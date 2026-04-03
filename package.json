@@ -1,0 +1,26 @@
+{
+    "name": "whatsapp-issue-tracker",
+    "version": "1.0.0",
+    "description": "WhatsApp bot that logs #issue messages to Excel using Baileys",
+    "main": "bot.js",
+    "scripts": {
+      "start":       "node bot.js",
+      "start:pm2":   "pm2 start bot.js --name issue-tracker",
+      "list-groups": "node list-groups.js",
+      "stop:pm2":    "pm2 stop issue-tracker",
+      "logs:pm2":    "pm2 logs issue-tracker"
+    },
+    "dependencies": {
+      "@whiskeysockets/baileys": "^6.7.9",
+      "exceljs":                 "^4.4.0",
+      "pino":                    "^9.0.0",
+      "qrcode-terminal":         "^0.12.0",
+      "qrcode":                  "^1.5.1"
+    },
+    "devDependencies": {
+      "pm2":                     "^5.4.2"
+    },
+    "engines": {
+      "node": ">=18.0.0"
+    }
+  }
